@@ -2,6 +2,13 @@
 
 Notable changes to the Docker Headscale server are documented here.
 
+## 2026-11-30
+
+### Fixed
+
+- Preserve the original deployment or upgrade classification when
+  retrying a failed anonymous usage report on a later startup.
+
 ## 2026-11-01
 
 ### Security
