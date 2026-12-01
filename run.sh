@@ -134,7 +134,9 @@ report_usage_stream() (
   # Keep the lock inode in place and let the kernel release it at exit.
   if command -v flock >/dev/null 2>&1; then
     [ ! -L "$usage_lock" ] && mkdir -p -- "$usage_lock" || return 0
-    exec 9< "$usage_lock"
+    usage_lock_file="$usage_lock/lock"
+    [ ! -L "$usage_lock_file" ] && { [ ! -e "$usage_lock_file" ] || [ -f "$usage_lock_file" ]; } || return 0
+    exec 9>> "$usage_lock_file" || return 0
     flock -n 9 || return 0
   fi
 
