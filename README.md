@@ -20,7 +20,7 @@ Docker image to run a [Headscale](https://github.com/juanfont/headscale) server 
 - **Without Docker:** [Headscale install script](https://github.com/hwdsl2/headscale-install)
 - **VPN:** [WireGuard](https://github.com/hwdsl2/docker-wireguard), [OpenVPN](https://github.com/hwdsl2/docker-openvpn), [IPsec VPN](https://github.com/hwdsl2/docker-ipsec-vpn-server)
 - **AI:** [Self-Hosted AI Stack](https://github.com/hwdsl2/self-hosted-ai-stack) for local LLMs, chat, RAG, voice and AI tools
-- **Books:** [Privacy Tools in the Age of AI](https://books2read.com/privacy?store=amazon) · [The Self-Hosted AI Builder’s Guide](https://books2read.com/aiguide?store=amazon)
+- **Books:** [VPN and privacy](https://github.com/hwdsl2/setup-ipsec-vpn/blob/master/docs/vpn-book.md) · [The Self-Hosted AI Builder’s Guide](https://books2read.com/aiguide?store=amazon)
 
 ## Quick start
 

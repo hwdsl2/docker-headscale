@@ -20,7 +20,7 @@
 - **不使用 Docker：** [Headscale 安装脚本](https://github.com/hwdsl2/headscale-install/blob/main/docs/README-zh.md)
 - **VPN：** [WireGuard](https://github.com/hwdsl2/docker-wireguard/blob/main/docs/README-zh.md)、[OpenVPN](https://github.com/hwdsl2/docker-openvpn/blob/main/docs/README-zh.md)、[IPsec VPN](https://github.com/hwdsl2/docker-ipsec-vpn-server/blob/master/README-zh.md)
 - **AI：** [自托管 AI 套件](https://github.com/hwdsl2/self-hosted-ai-stack/blob/main/docs/README-zh.md)，用于本地 LLM、聊天、RAG、语音和 AI 工具
-- **图书：** [Privacy Tools in the Age of AI](https://books2read.com/privacy?store=amazon) · [The Self-Hosted AI Builder’s Guide](https://books2read.com/aiguide?store=amazon)
+- **图书：** [VPN 与隐私](https://github.com/hwdsl2/setup-ipsec-vpn/blob/master/docs/vpn-book-zh.md) · [The Self-Hosted AI Builder’s Guide](https://books2read.com/aiguide?store=amazon)
 
 ## 快速开始
 

@@ -20,7 +20,7 @@ Docker-образ для запуска сервера [Headscale](https://githu
 - **Без Docker:** [Скрипт установки Headscale](https://github.com/hwdsl2/headscale-install/blob/main/docs/README-ru.md)
 - **VPN:** [WireGuard](https://github.com/hwdsl2/docker-wireguard/blob/main/docs/README-ru.md), [OpenVPN](https://github.com/hwdsl2/docker-openvpn/blob/main/docs/README-ru.md), [IPsec VPN](https://github.com/hwdsl2/docker-ipsec-vpn-server/blob/master/README-ru.md)
 - **AI:** [Стек ИИ на своём сервере](https://github.com/hwdsl2/self-hosted-ai-stack/blob/main/docs/README-ru.md) для локальных LLM, чата, RAG, голосовых функций и инструментов ИИ
-- **Книги:** [Privacy Tools in the Age of AI](https://books2read.com/privacy?store=amazon) · [The Self-Hosted AI Builder’s Guide](https://books2read.com/aiguide?store=amazon)
+- **Книги:** [VPN и конфиденциальность](https://github.com/hwdsl2/setup-ipsec-vpn/blob/master/docs/vpn-book.md) · [The Self-Hosted AI Builder’s Guide](https://books2read.com/aiguide?store=amazon)
 
 ## Быстрый старт
 
